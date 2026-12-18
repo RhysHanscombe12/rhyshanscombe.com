@@ -4,7 +4,7 @@
 
 ## Strengths
 - Events and sponsorship: ran 14 events in 2026 (12 monthly online meetups, a community launch at Brentford FC's Gtech Community Stadium and a two-day online conference), booked 22 speakers for 29 talks, 1,321 registrations and 594 live attendances.
-- Community: runs a data community forum of about 1,000 members.
+- Community: runs a data community forum of 1,000+ members.
 - Email and lifecycle marketing: email list of about 5,000; behaviour-based journeys in Mailchimp and Zapier.
 - Go-to-market and sales enablement: market research, buyer personas, launch plans and sales decks.
 

@@ -21,8 +21,7 @@ STATS = f"""<div class="stats">
 {data_table(["Measure","2026"],[["Registrations","1,321"],["Live attendances","594"]])}</div>
 <div class="card dark"><h3>Speakers I booked</h3><div class="big">22</div><p class="note">for 29 talks across the year</p></div>
 <div class="card"><h3>Countries registered</h3><div class="big">39</div><p class="note">for the two-day online conference</p></div>
-<div class="card"><h3>Average watch time</h3><div class="big">3<small>hrs</small></div><p class="note">per conference attendee, about</p></div>
-<div class="card"><h3>Community forum</h3><div class="big">1,000</div><p class="note">members, about</p></div>
+<div class="card span2"><h3>Community forum</h3><div class="big">1,000+</div><p class="note">community members</p></div>
 <div class="card dark span2"><h3>Ad spend on the conference</h3><div class="big">£0</div><p class="note">Every registration came from email, LinkedIn and our own channels.</p></div>
 </div>"""
 
@@ -196,7 +195,6 @@ page("index.html", "Rhys Hanscombe | Marketing Manager: events, community and em
 <div><p class="hello">Hi, I'm</p>
 <h1>Rhys Hanscombe</h1>
 <p class="role">Marketing Manager. I run events, communities, email and launches for three B2B brands.</p>
-<ul class="chips" aria-label="2026 highlights"><li><b>14</b> events in 2026</li><li><b>1,321</b> registrations</li><li><b>22</b> speakers booked</li></ul>
 <div class="actions"><a class="btn" href="/work/">See my work</a><a class="btn-ghost" href="{CV}">Download my CV</a></div></div>
 <div class="photo-wrap"><div class="photo-card"><img src="/assets/rhys.webp" alt="Rhys Hanscombe smiling" width="463" height="647" fetchpriority="high"></div>
 <a class="badge" href="{MAILTO}"{CTA_EXT}>{CTA.replace(" ", "<br>")}</a></div>
@@ -211,7 +209,7 @@ page("index.html", "Rhys Hanscombe | Marketing Manager: events, community and em
 <div class="section-head"><div><h2 id="do-h">What I do</h2><p class="lede">Four things I do every week, and would bring to your team.</p></div></div>
 <div class="skills">
 <div class="card"><div class="ico">{ICONS['events']}</div><h3>Events and sponsorship</h3><p>I plan, promote and run events, from monthly online meetups to two-day conferences. I book the speakers, pitch sponsors and plan the year's industry events against a budget.</p></div>
-<div class="card"><div class="ico">{ICONS['community']}</div><h3>Community</h3><p>I run a forum of about 1,000 data professionals and its monthly meetups. I fill the seats and hand the right people to sales.</p></div>
+<div class="card"><div class="ico">{ICONS['community']}</div><h3>Community</h3><p>I run a forum of 1,000+ data professionals and its monthly meetups. I fill the seats and hand the right people to sales.</p></div>
 <div class="card"><div class="ico">{ICONS['email']}</div><h3>Email and lifecycle</h3><p>I build email journeys that move people from sign-up to finish, automated with Mailchimp and Zapier.</p></div>
 <div class="card"><div class="ico">{ICONS['gtm']}</div><h3>Go-to-market and sales enablement</h3><p>I research new markets, build buyer personas and plan launches with technical and leadership teams. Then I give sales the decks and case studies to sell.</p></div>
 </div></div></section>
@@ -303,7 +301,7 @@ page("about/index.html", "About Rhys Hanscombe | From groundsman to Marketing Ma
 <section class="band"><div class="wrap two">
 <div><h2>How I got here</h2><ol class="timeline">{tl}</ol></div>
 <div><h2>What I bring</h2>
-<p>In 2026 I ran 14 events, booked 22 speakers for 29 talks and produced our video podcast. I run a community forum of about 1,000 members and an email list of about 5,000. I plan how our new services go to market and build the decks sales use to sell them.</p>
+<p>In 2026 I ran 14 events, booked 22 speakers for 29 talks and produced our video podcast. I run a community forum of 1,000+ members and an email list of about 5,000. I plan how our new services go to market and build the decks sales use to sell them.</p>
 <p style="margin-top:14px">I'm a qualified personal trainer, I studied sports science, I race karts and I run ultras. I'm the customer sport, fitness and health brands sell to.</p>
 <h2 style="margin-top:44px">Qualifications</h2>
 <ul class="quals">
@@ -389,7 +387,7 @@ open(os.path.join(OUT, "llms.txt"), "w").write(f"""# {NAME}
 
 ## Strengths
 - Events and sponsorship: ran 14 events in 2026 (12 monthly online meetups, a community launch at Brentford FC's Gtech Community Stadium and a two-day online conference), booked 22 speakers for 29 talks, 1,321 registrations and 594 live attendances.
-- Community: runs a data community forum of about 1,000 members.
+- Community: runs a data community forum of 1,000+ members.
 - Email and lifecycle marketing: email list of about 5,000; behaviour-based journeys in Mailchimp and Zapier.
 - Go-to-market and sales enablement: market research, buyer personas, launch plans and sales decks.
 

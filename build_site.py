@@ -83,7 +83,7 @@ def head_nav(current):
         return f'<a href="{href}"{cur}>{label}</a>'
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
-<a class="brand" href="/" aria-label="{NAME}, home"><span class="av"><img src="/assets/rhys.webp" alt="" width="463" height="647"></span>{NAME}</a>
+<a class="brand" href="/" aria-label="{NAME}, home"><img class="av" src="/assets/avatar.webp" alt="" width="40" height="40">{NAME}</a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
 <nav class="site-nav" id="nav" aria-label="Main">{link('/work/','Work')}{link('/articles/','Articles')}{link('/about/','About')}<a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn</a><a class="btn" href="{MAILTO}"{CTA_EXT}>{CTA}</a></nav>
 </div></header>"""
@@ -92,7 +92,7 @@ def contact_block():
     sub = "Email is the quickest way to reach me." if EMAIL else "LinkedIn is the quickest way to reach me."
     ghost = f'<a class="btn-ghost" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>' if EMAIL else f'<a class="btn-ghost" href="{CV}">Download my CV</a>'
     return f"""<section class="contact on-dark" id="contact" aria-labelledby="contact-h"><div class="wrap">
-<div class="avatar"><img src="/assets/rhys.webp" alt="Rhys Hanscombe" width="463" height="647" loading="lazy"></div>
+<img class="avatar" src="/assets/avatar.webp" alt="Rhys Hanscombe" width="120" height="120" loading="lazy">
 <div><h2 id="contact-h">Let's work together</h2><p>{sub}</p></div>
 <div class="actions"><a class="btn" href="{MAILTO}"{CTA_EXT}>{CTA}</a>{ghost}</div>
 </div></section>

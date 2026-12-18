@@ -486,7 +486,7 @@ page("index.html", "Rhys Hanscombe | Marketing for sport, fitness and health",
 </div>
 <div class="panel" role="tabpanel" id="p-foot" aria-labelledby="t-foot"><p>Before marketing, I kept the pitches at Portsmouth FC. This time I was on one, at Fratton Park.</p></div>
 <div class="panel" role="tabpanel" id="p-kart" aria-labelledby="t-kart" hidden><p>I've raced karts since 2022, in club races and the British Universities Karting Championship.</p></div>
-<div class="panel" role="tabpanel" id="p-race" aria-labelledby="t-race" hidden><p>Race day in my Hanscombe Racing helmet. Karting taught me to prepare well and review every session.</p></div>
+<div class="panel" role="tabpanel" id="p-race" aria-labelledby="t-race" hidden><p>Race day, in my Hanscombe Racing colours.</p></div>
 </div>
 <figure class="stage" aria-live="polite">
 <img class="on" data-for="t-foot" src="/assets/football-1600.webp" srcset="/assets/football-800.webp 800w, /assets/football-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="Rhys playing football at Fratton Park" width="1600" height="1200">

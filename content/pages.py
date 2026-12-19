@@ -406,6 +406,5 @@ open(os.path.join(OUT, "llms.txt"), "w").write(f"""# {NAME}
 ## Contact
 {contact_lines}""")
 open(os.path.join(OUT, "assets/site.css"), "w").write(CSS)
-open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#034AFC"/><text x="31" y="43" font-family="Montserrat,Arial,sans-serif" font-weight="900" font-size="28" fill="#fff" text-anchor="middle">RH</text><circle cx="51" cy="41" r="4" fill="#FF7A1F"/></svg>')
 open(os.path.join(OUT, "CNAME"), "w").write("rhyshanscombe.com\n")
 print(f"built {len(PAGES)} pages, {len(ARTICLES)} native articles")

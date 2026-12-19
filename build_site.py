@@ -114,7 +114,7 @@ def page(path, title, desc, current, body, extra="", ld=(), og_type="website", i
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}{image}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#034AFC">
-<link rel="icon" href="/assets/favicon.svg"><link rel="alternate" type="application/rss+xml" title="{NAME}: articles" href="/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="{NAME}: articles" href="/feed.xml">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={CSS_V}">
 {jsonld(*ld)}</head><body>

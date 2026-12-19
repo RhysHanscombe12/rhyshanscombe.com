@@ -37,6 +37,8 @@ SUBSTACK_POSTS = [
 ]
 
 CSS = open(os.path.join(OUT, "assets/site.src.css")).read()
+import hashlib
+CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]
 
 ICONS = {
  "events": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>',
@@ -114,7 +116,7 @@ def page(path, title, desc, current, body, extra="", ld=(), og_type="website", i
 <meta name="theme-color" content="#034AFC">
 <link rel="icon" href="/assets/favicon.svg"><link rel="alternate" type="application/rss+xml" title="{NAME}: articles" href="/feed.xml">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={CSS_V}">
 {jsonld(*ld)}</head><body>
 {head_nav(current)}
 <main id="main">{body}</main>

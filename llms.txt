@@ -17,7 +17,7 @@
 - [About](https://rhyshanscombe.com/about/): career from groundsman at Portsmouth FC (2018) to Marketing Manager (2025).
 - [Work](https://rhyshanscombe.com/work/)
 - [Articles](https://rhyshanscombe.com/articles/)
-- [CV (PDF)](https://rhyshanscombe.com/assets/Rhys_Hanscombe_CV.pdf)
+- [CV (PDF)](https://rhyshanscombe.com/assets/Rhys-Hanscombe-CV.pdf)
 
 ## Articles
 - [The future of marketing is AI](https://rhyshanscombemarketing.substack.com/p/the-future-of-marketing-is-ai) (2026-08-05)

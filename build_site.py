@@ -13,7 +13,7 @@ NAME = "Rhys Hanscombe"
 EMAIL = os.environ.get("SITE_EMAIL", "").strip()
 LINKEDIN = "https://www.linkedin.com/in/rhyshanscombe/"
 SUBSTACK = "https://rhyshanscombemarketing.substack.com"
-CV = "/assets/Rhys_Hanscombe_CV.pdf"
+CV = "/assets/Rhys-Hanscombe-CV.pdf"
 MAILTO = ("mailto:" + EMAIL) if EMAIL else LINKEDIN
 CTA = "Email me" if EMAIL else "Message me"
 CTA_EXT = "" if EMAIL else ' target="_blank" rel="noopener"'

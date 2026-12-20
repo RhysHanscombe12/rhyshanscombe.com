@@ -225,11 +225,9 @@ page("index.html", "Rhys Hanscombe | Marketing Manager: events, community and em
 <div class="tabs" role="tablist" aria-label="Photos from outside work">
 <button class="tab" role="tab" id="t-foot" aria-selected="true" aria-controls="p-foot">Football</button>
 <button class="tab" role="tab" id="t-kart" aria-selected="false" aria-controls="p-kart" tabindex="-1">Racing</button>
-<button class="tab" role="tab" id="t-race" aria-selected="false" aria-controls="p-race" tabindex="-1">Race day</button>
 </div>
 <div class="panel" role="tabpanel" id="p-foot" aria-labelledby="t-foot"><p>Playing a match at Fratton Park.</p></div>
 <div class="panel" role="tabpanel" id="p-kart" aria-labelledby="t-kart" hidden><p>I've raced karts since 2022 in club races.</p></div>
-<div class="panel" role="tabpanel" id="p-race" aria-labelledby="t-race" hidden><p>Race day, in my Hanscombe Racing colours.</p></div>
 <ul class="facts">
 <li><b>Level 3 Personal Trainer</b>and NASM Performance Enhancement Specialist</li>
 <li><b>Sports science</b>Year 1, BSc at the University of Portsmouth</li>
@@ -239,7 +237,6 @@ page("index.html", "Rhys Hanscombe | Marketing Manager: events, community and em
 <figure class="stage" aria-live="polite">
 <img class="on" data-for="t-foot" src="/assets/football-1600.webp" srcset="/assets/football-800.webp 800w, /assets/football-1600.webp 1600w" sizes="(max-width:760px) 100vw, 640px" alt="Rhys playing football at Fratton Park" width="1600" height="1200" loading="lazy">
 <img data-for="t-kart" src="/assets/kart-wave-1600.webp" srcset="/assets/kart-wave-800.webp 800w, /assets/kart-wave-1600.webp 1600w" sizes="(max-width:760px) 100vw, 640px" alt="Rhys waving from his kart on track" width="1600" height="1200" loading="lazy">
-<img data-for="t-race" src="/assets/kart-side-1600.webp" srcset="/assets/kart-side-800.webp 800w, /assets/kart-side-1600.webp 1600w" sizes="(max-width:760px) 100vw, 640px" alt="Rhys racing kart number 12" width="1600" height="1200" loading="lazy">
 </figure>
 </div></section>
 
